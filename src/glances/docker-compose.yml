@@ -1,0 +1,67 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Glances image (nicolargo/glances on
+    # Docker Hub, the project's own image),
+    # version-pinned to the 5.0.0.1 release for both
+    # amd64 and arm64 (verified from the registry
+    # manifest list), not latest.
+    image: nicolargo/glances:5.0.0.1
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # Web server mode: the image runs
+    # "python -m glances ${GLANCES_OPT}", and without
+    # GLANCES_OPT it would start the console TUI
+    # instead. "-w" starts the Web UI + REST API on
+    # 61208. The image ships /etc/glances/glances.conf
+    # with bind_address=0.0.0.0 (upstream v5 otherwise
+    # binds loopback only), so the port mapping below
+    # reaches it; verified live.
+    environment:
+      - GLANCES_OPT=-w
+      - TZ=${TZ:-Asia/Shanghai}
+    # Share the host PID namespace (upstream's own web
+    # server example does the same) so the process
+    # list, CPU and memory views describe the NAS
+    # itself, not just this container. This is not
+    # privileged mode and not host networking: no
+    # devices, no docker.sock and no host filesystem
+    # are mounted, so the network and filesystem views
+    # show the container only (disclosed in the .lang,
+    # all 26 languages).
+    pid: "host"
+    # Web UI / REST API port only (61208 inside the
+    # container). Glances is stateless here: it stores
+    # nothing, so no volume is mounted and a first
+    # start needs no pre-configuration (verified live
+    # from a completely empty start).
+    ports:
+      - "18163:61208"
+    # There is no login (upstream serves the Web UI
+    # and API unauthenticated unless a password hash
+    # is configured, and no credential is packaged),
+    # so anyone on the network can view system
+    # information, including the host process list.
+    # The connection is plain HTTP: use it only on a
+    # trusted LAN and never expose it to the internet
+    # (see the .lang, disclosed in all 26 languages).
+    healthcheck:
+      # Same probe as the image's own built-in
+      # healthcheck (curl is in the image; /healthz is
+      # upstream's unauthenticated liveness endpoint),
+      # with proxy variables unset first so the probe
+      # always goes directly to loopback even if the
+      # host environment defines a proxy. Verified
+      # live: exit 0 against the running server,
+      # exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -f http://127.0.0.1:61208/healthz || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+x-app-meta:
+  web:
+    port: 18163
+    protocol: http

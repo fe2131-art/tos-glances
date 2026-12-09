@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Glances TOS 7 Docker application.
+# File name MUST be: glances.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances 在网页仪表盘中实时显示您的 TerraMaster NAS 状态——CPU、内存、负载、进程等——并提供 REST API，全部在单个容器内。基于官方 nicolargo/glances 容器镜像打包（LGPL-3.0）。它共享主机的进程列表（pid: host），因此您看到的是 NAS 本身的进程；网络和文件系统视图仅显示容器，且未挂载 Docker 套接字。没有登录：网络上的任何人都可以查看系统信息。连接为明文 HTTP：请仅在可信局域网中使用，切勿暴露到互联网。不存储任何数据；首次下载约 49 MB。"
+
+[zh-hk]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances 在網頁儀表板中即時顯示您的 TerraMaster NAS 狀態——CPU、記憶體、負載、程序等——並提供 REST API，全部在單個容器內。基於官方 nicolargo/glances 容器映像打包（LGPL-3.0）。它共享主機的程序列表（pid: host），因此您看到的是 NAS 本身的程序；網絡和檔案系統檢視僅顯示容器，且未掛載 Docker 套接字。沒有登入：網絡上的任何人都可以查看系統資訊。連線為明文 HTTP：請僅在可信區域網路中使用，切勿暴露到網際網路。不儲存任何資料；首次下載約 49 MB。"
+
+[en-us]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances shows a live view of your TerraMaster NAS — CPU, memory, load, processes and more — in a web dashboard with a REST API, in a single container. Packaged from the official nicolargo/glances container image (LGPL-3.0). It shares the host process list (pid: host), so you see the NAS's own processes; the network and filesystem views show the container only, and no Docker socket is mounted. There is no login: anyone on your network can view system information. Plain HTTP: trusted LAN only, never expose it to the internet. Nothing is stored; the first download is about 49 MB."
+
+[ko-kr]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances는 TerraMaster NAS의 상태(CPU, 메모리, 부하, 프로세스 등)를 REST API를 갖춘 웹 대시보드로 실시간 표시하며, 모두 단일 컨테이너에서 동작합니다. 공식 nicolargo/glances 컨테이너 이미지(LGPL-3.0)로 패키징되었습니다. 호스트 프로세스 목록을 공유(pid: host)하므로 NAS 자체의 프로세스를 볼 수 있습니다. 네트워크와 파일 시스템 보기는 컨테이너만 표시하며 Docker 소켓은 마운트되지 않습니다. 로그인이 없어 네트워크의 누구나 시스템 정보를 볼 수 있습니다. 평문 HTTP이므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 아무것도 저장하지 않으며 첫 다운로드는 약 49 MB입니다."
+
+[ja-jp]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances は TerraMaster NAS の状態（CPU、メモリ、負荷、プロセスなど）を REST API 付きのウェブダッシュボードでリアルタイムに表示します。すべて単一のコンテナで動作します。公式 nicolargo/glances コンテナイメージ（LGPL-3.0）でパッケージングされています。ホストのプロセス一覧を共有する（pid: host）ため、NAS 自体のプロセスが見えます。ネットワークとファイルシステムの表示はコンテナのみで、Docker ソケットはマウントされていません。ログインはありません。ネットワーク上の誰でもシステム情報を見られます。平文 HTTP のため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。データは保存されません。初回ダウンロードは約 49 MB です。"
+
+[de-de]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances zeigt eine Live-Ansicht Ihres TerraMaster NAS — CPU, Speicher, Last, Prozesse und mehr — in einem Web-Dashboard mit REST-API, in einem einzigen Container. Gepackt aus dem offiziellen nicolargo/glances-Container-Image (LGPL-3.0). Es teilt die Prozessliste des Hosts (pid: host), sodass Sie die eigenen Prozesse des NAS sehen; Netzwerk- und Dateisystemansichten zeigen nur den Container, und es ist kein Docker-Socket eingebunden. Es gibt keine Anmeldung: Jeder in Ihrem Netzwerk kann Systeminformationen sehen. Unverschlüsseltes HTTP: nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Es wird nichts gespeichert; der erste Download beträgt etwa 49 MB."
+
+[fr-fr]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances affiche en direct l'état de votre NAS TerraMaster — processeur, mémoire, charge, processus et plus — dans un tableau de bord web avec API REST, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle nicolargo/glances (LGPL-3.0). Il partage la liste des processus de l'hôte (pid: host), vous voyez donc les processus du NAS lui-même ; les vues réseau et système de fichiers ne montrent que le conteneur, et aucun socket Docker n'est monté. Il n'y a pas de connexion : toute personne sur votre réseau peut voir les informations système. HTTP en clair : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Rien n'est stocké ; le premier téléchargement est d'environ 49 Mo."
+
+[it-it]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances mostra in tempo reale lo stato del tuo NAS TerraMaster — CPU, memoria, carico, processi e altro — in una dashboard web con API REST, in un singolo container. Pacchettizzato dall'immagine container ufficiale nicolargo/glances (LGPL-3.0). Condivide l'elenco dei processi dell'host (pid: host), quindi vedi i processi del NAS stesso; le viste di rete e filesystem mostrano solo il container e nessun socket Docker è montato. Non c'è accesso: chiunque sulla tua rete può vedere le informazioni di sistema. HTTP in chiaro: solo LAN fidata, non esporlo mai a Internet. Non viene salvato nulla; il primo download è di circa 49 MB."
+
+[es-es]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances muestra en vivo el estado de tu NAS TerraMaster — CPU, memoria, carga, procesos y más — en un panel web con API REST, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial nicolargo/glances (LGPL-3.0). Comparte la lista de procesos del host (pid: host), así que ves los procesos del propio NAS; las vistas de red y sistema de archivos muestran solo el contenedor y no se monta ningún socket de Docker. No hay inicio de sesión: cualquiera en tu red puede ver la información del sistema. HTTP sin cifrar: solo en una LAN de confianza, nunca lo expongas a Internet. No se guarda nada; la primera descarga es de unos 49 MB."
+
+[hu-hu]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "A Glances élő képet mutat a TerraMaster NAS állapotáról — CPU, memória, terhelés, folyamatok és egyebek — REST API-val ellátott webes irányítópulton, egyetlen konténerben. A hivatalos nicolargo/glances konténerképből csomagolva (LGPL-3.0). Megosztja a gazdagép folyamatlistáját (pid: host), így magát a NAS folyamatait látja; a hálózati és fájlrendszer-nézetek csak a konténert mutatják, és nincs Docker-socket csatolva. Nincs bejelentkezés: a hálózatán bárki megtekintheti a rendszerinformációkat. Titkosítatlan HTTP: csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Semmit nem tárol; az első letöltés körülbelül 49 MB."
+
+[pl-pl]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances pokazuje na żywo stan Twojego NAS TerraMaster — procesor, pamięć, obciążenie, procesy i więcej — w panelu webowym z API REST, w jednym kontenerze. Spakowane z oficjalnego obrazu kontenera nicolargo/glances (LGPL-3.0). Udostępnia listę procesów hosta (pid: host), więc widzisz procesy samego NAS; widoki sieci i systemu plików pokazują tylko kontener, a gniazdo Dockera nie jest montowane. Nie ma logowania: każdy w Twojej sieci może zobaczyć informacje o systemie. Zwykły HTTP: tylko zaufana sieć LAN, nigdy nie wystawiaj go do internetu. Nic nie jest zapisywane; pierwsze pobranie to około 49 MB."
+
+[tr-tr]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances, TerraMaster NAS'ınızın durumunu — CPU, bellek, yük, süreçler ve daha fazlası — REST API'li bir web panosunda canlı gösterir; tek bir kapsayıcıda çalışır. Resmi nicolargo/glances kapsayıcı görüntüsünden paketlenmiştir (LGPL-3.0). Ana makinenin süreç listesini paylaşır (pid: host), böylece NAS'ın kendi süreçlerini görürsünüz; ağ ve dosya sistemi görünümleri yalnızca kapsayıcıyı gösterir ve Docker soketi bağlanmaz. Oturum açma yoktur: ağınızdaki herkes sistem bilgilerini görebilir. Düz HTTP: yalnızca güvenilir LAN'da kullanın, asla internete açmayın. Hiçbir şey saklanmaz; ilk indirme yaklaşık 49 MB'dir."
+
+[ru-ru]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances показывает в реальном времени состояние вашего NAS TerraMaster — процессор, память, нагрузку, процессы и другое — в веб-панели с REST API, в одном контейнере. Упаковано из официального образа контейнера nicolargo/glances (LGPL-3.0). Он разделяет список процессов хоста (pid: host), поэтому вы видите процессы самого NAS; представления сети и файловой системы показывают только контейнер, а сокет Docker не монтируется. Входа нет: любой в вашей сети может видеть системную информацию. Обычный HTTP: только доверенная локальная сеть, никогда не открывайте доступ из интернета. Ничего не сохраняется; первая загрузка — около 49 МБ."
+
+[pt-pt]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "O Glances mostra em direto o estado do seu NAS TerraMaster — CPU, memória, carga, processos e mais — num painel web com API REST, num único contentor. Empacotado a partir da imagem de contentor oficial nicolargo/glances (LGPL-3.0). Partilha a lista de processos do anfitrião (pid: host), pelo que vê os processos do próprio NAS; as vistas de rede e sistema de ficheiros mostram apenas o contentor e nenhum socket Docker é montado. Não há início de sessão: qualquer pessoa na sua rede pode ver informações do sistema. HTTP simples: apenas LAN de confiança, nunca o exponha à Internet. Nada é guardado; o primeiro download é de cerca de 49 MB."
+
+[cs-cz]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances zobrazuje živý stav vašeho NAS TerraMaster — CPU, paměť, zátěž, procesy a další — ve webovém panelu s REST API, v jediném kontejneru. Zabaleno z oficiálního kontejnerového obrazu nicolargo/glances (LGPL-3.0). Sdílí seznam procesů hostitele (pid: host), takže vidíte procesy samotného NAS; zobrazení sítě a souborového systému ukazují pouze kontejner a žádný socket Dockeru není připojen. Není zde přihlášení: kdokoli ve vaší síti může vidět systémové informace. Prosté HTTP: pouze důvěryhodná LAN, nikdy nevystavujte internetu. Nic se neukládá; první stažení je asi 49 MB."
+
+[da-dk]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances viser en livevisning af din TerraMaster NAS — CPU, hukommelse, belastning, processer og mere — i et webdashboard med REST API, i en enkelt container. Pakket fra det officielle nicolargo/glances-containerimage (LGPL-3.0). Den deler værtens procesliste (pid: host), så du ser NAS'ets egne processer; netværks- og filsystemvisninger viser kun containeren, og ingen Docker-socket er monteret. Der er ingen login: alle på dit netværk kan se systemoplysninger. Almindelig HTTP: kun betroet LAN, udsæt den aldrig for internettet. Intet gemmes; den første download er ca. 49 MB."
+
+[nl-nl]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances toont een live weergave van je TerraMaster NAS — CPU, geheugen, belasting, processen en meer — in een webdashboard met REST-API, in één container. Verpakt vanuit de officiële nicolargo/glances-containerimage (LGPL-3.0). Het deelt de proceslijst van de host (pid: host), dus je ziet de processen van de NAS zelf; de netwerk- en bestandssysteemweergaven tonen alleen de container en er is geen Docker-socket gekoppeld. Er is geen login: iedereen op je netwerk kan systeeminformatie zien. Gewone HTTP: alleen vertrouwd LAN, stel het nooit bloot aan internet. Er wordt niets opgeslagen; de eerste download is ongeveer 49 MB."
+
+[nb-no]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances viser en sanntidsvisning av TerraMaster NAS-en din — CPU, minne, belastning, prosesser og mer — i et webdashbord med REST-API, i én enkelt container. Pakket fra det offisielle nicolargo/glances-containerbildet (LGPL-3.0). Den deler vertens prosessliste (pid: host), så du ser NAS-ens egne prosesser; nettverks- og filsystemvisningene viser bare containeren, og ingen Docker-socket er montert. Det er ingen pålogging: alle på nettverket ditt kan se systeminformasjon. Vanlig HTTP: bare betrodd LAN, aldri eksponer den for internett. Ingenting lagres; første nedlasting er ca. 49 MB."
+
+[sv-se]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances visar en livevy av din TerraMaster NAS — CPU, minne, belastning, processer med mera — i en webbinstrumentpanel med REST-API, i en enda container. Paketerad från den officiella nicolargo/glances-containerbilden (LGPL-3.0). Den delar värdens processlista (pid: host), så du ser NAS:ens egna processer; nätverks- och filsystemvyerna visar bara containern och ingen Docker-socket är monterad. Det finns ingen inloggning: alla på ditt nätverk kan se systeminformation. Vanlig HTTP: endast betrott LAN, exponera den aldrig mot internet. Inget lagras; första nedladdningen är cirka 49 MB."
+
+[el-gr]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Το Glances δείχνει ζωντανά την κατάσταση του TerraMaster NAS σας — CPU, μνήμη, φόρτο, διεργασίες και άλλα — σε έναν πίνακα ιστού με REST API, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ nicolargo/glances (LGPL-3.0). Μοιράζεται τη λίστα διεργασιών του κεντρικού υπολογιστή (pid: host), οπότε βλέπετε τις διεργασίες του ίδιου του NAS· οι προβολές δικτύου και συστήματος αρχείων δείχνουν μόνο το κοντέινερ και δεν προσαρτάται υποδοχή Docker. Δεν υπάρχει σύνδεση: οποιοσδήποτε στο δίκτυό σας μπορεί να δει πληροφορίες συστήματος. Απλό HTTP: μόνο αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Δεν αποθηκεύεται τίποτα· η πρώτη λήψη είναι περίπου 49 MB."
+
+[ro-ro]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances arată în timp real starea NAS-ului dvs. TerraMaster — CPU, memorie, încărcare, procese și altele — într-un panou web cu API REST, într-un singur container. Împachetat din imaginea oficială de container nicolargo/glances (LGPL-3.0). Împarte lista de procese a gazdei (pid: host), astfel încât vedeți procesele NAS-ului însuși; vizualizările de rețea și sistem de fișiere arată doar containerul și niciun socket Docker nu este montat. Nu există autentificare: oricine din rețeaua dvs. poate vedea informațiile de sistem. HTTP simplu: doar LAN de încredere, nu îl expuneți niciodată la internet. Nu se stochează nimic; prima descărcare este de aproximativ 49 MB."
+
+[th-th]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances แสดงสถานะแบบเรียลไทม์ของ TerraMaster NAS ของคุณ — CPU หน่วยความจำ โหลด โปรเซส และอื่นๆ — ในแดชบอร์ดเว็บพร้อม REST API ในคอนเทนเนอร์เดียว แพ็กเกจจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการ nicolargo/glances (LGPL-3.0) มันแชร์รายการโปรเซสของโฮสต์ (pid: host) คุณจึงเห็นโปรเซสของ NAS เอง มุมมองเครือข่ายและระบบไฟล์แสดงเฉพาะคอนเทนเนอร์ และไม่มีการเมานต์ Docker socket ไม่มีการเข้าสู่ระบบ: ทุกคนในเครือข่ายของคุณสามารถดูข้อมูลระบบได้ HTTP ธรรมดา: ใช้เฉพาะ LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดสู่อินเทอร์เน็ต ไม่มีการจัดเก็บข้อมูลใดๆ การดาวน์โหลดครั้งแรกประมาณ 49 MB"
+
+[vi-vn]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances hiển thị trực tiếp trạng thái NAS TerraMaster của bạn — CPU, bộ nhớ, tải, tiến trình và hơn nữa — trong bảng điều khiển web có REST API, trong một container duy nhất. Được đóng gói từ image container chính thức nicolargo/glances (LGPL-3.0). Nó chia sẻ danh sách tiến trình của máy chủ (pid: host), vì vậy bạn thấy các tiến trình của chính NAS; chế độ xem mạng và hệ thống tập tin chỉ hiển thị container và không có socket Docker nào được gắn. Không có đăng nhập: bất kỳ ai trên mạng của bạn đều có thể xem thông tin hệ thống. HTTP thuần: chỉ dùng trên LAN tin cậy, không bao giờ mở ra internet. Không lưu trữ gì; lần tải đầu tiên khoảng 49 MB."
+
+[id-id]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances menampilkan tampilan langsung NAS TerraMaster Anda — CPU, memori, beban, proses, dan lainnya — di dasbor web dengan REST API, dalam satu kontainer. Dikemas dari image kontainer resmi nicolargo/glances (LGPL-3.0). Ia berbagi daftar proses host (pid: host), sehingga Anda melihat proses NAS itu sendiri; tampilan jaringan dan sistem berkas hanya menunjukkan kontainer, dan tidak ada soket Docker yang dipasang. Tidak ada login: siapa pun di jaringan Anda dapat melihat informasi sistem. HTTP biasa: hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Tidak ada yang disimpan; unduhan pertama sekitar 49 MB."
+
+[ar-sa]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "يعرض Glances عرضًا مباشرًا لحالة TerraMaster NAS الخاص بك — وحدة المعالجة المركزية والذاكرة والحمل والعمليات والمزيد — في لوحة تحكم ويب مع REST API، في حاوية واحدة. مُعبأ من صورة الحاوية الرسمية nicolargo/glances (LGPL-3.0). يشارك قائمة عمليات المضيف (pid: host)، لذا ترى عمليات NAS نفسه؛ وتعرض طرق عرض الشبكة ونظام الملفات الحاوية فقط، ولا يتم تركيب أي مقبس Docker. لا يوجد تسجيل دخول: يمكن لأي شخص على شبكتك عرض معلومات النظام. HTTP عادي: شبكة محلية موثوقة فقط، لا تعرضه أبدًا للإنترنت. لا يتم تخزين أي شيء؛ التنزيل الأول حوالي 49 ميغابايت."
+
+[he-il]
+name = "Glances"
+auth = "__PUBLISHER__"
+descript = "Glances מציג תצוגה חיה של ה-TerraMaster NAS שלך — מעבד, זיכרון, עומס, תהליכים ועוד — בלוח מחוונים אינטרנטי עם REST API, במיכל אחד. ארוז מתמונת המיכל הרשמית nicolargo/glances (LGPL-3.0). הוא משתף את רשימת התהליכים של המארח (pid: host), כך שאתה רואה את התהליכים של ה-NAS עצמו; תצוגות הרשת ומערכת הקבצים מציגות את המיכל בלבד, ואין שקע Docker מותקן. אין התחברות: כל אחד ברשת שלך יכול לראות מידע על המערכת. HTTP רגיל: LAN מהימן בלבד, לעולם אל תחשוף אותו לאינטרנט. שום דבר לא נשמר; ההורדה הראשונה היא כ-49 MB."

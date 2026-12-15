@@ -10,6 +10,15 @@ services:
     image: nicolargo/glances:5.0.0.1
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User.
+    # Runs as 1000:1000 (stateless, no data folder).
+    # With pid: "host" it still reads the host process
+    # list from /proc, which is world-readable; the
+    # web server binds the unprivileged port 61208.
+    # Boot check must confirm the image default user
+    # (registry lookup was blocked by the egress proxy
+    # at conversion time).
+    user: "1000:1000"
     # Web server mode: the image runs
     # "python -m glances ${GLANCES_OPT}", and without
     # GLANCES_OPT it would start the console TUI
